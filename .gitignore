@@ -1,0 +1,6 @@
+.env
+composer.lock
+.vscode/
+vendor/
+install.lock
+.pdf
