@@ -1,0 +1,27 @@
+/* ── Customizações sobre o Bootstrap ─────────────── */
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* Cards com transição suave */
+.card {
+    transition: transform 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.12);
+}
+
+/* Login/Register centralizado vertical */
+.row.justify-content-center {
+    min-height: 70vh;
+    align-items: center;
+}

@@ -1,0 +1,82 @@
+{% extends 'layouts/base.html.twig' %}
+
+{% block title %}Registro — MVC App{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-5 col-lg-4">
+        <div class="card shadow-sm border-0">
+            <div class="card-body p-4">
+                <h2 class="text-center mb-4">
+                    <i class="bi bi-person-plus-fill text-success"></i>
+                    <br>Criar Conta
+                </h2>
+
+                <form method="POST" action="/register" autocomplete="off">
+                    {{ csrf_field() }}
+
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Nome</label>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            class="form-control"
+                            placeholder="Seu nome"
+                            required
+                            autofocus
+                        >
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="email" class="form-label">E-mail</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            class="form-control"
+                            placeholder="seu@email.com"
+                            required
+                        >
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="password" class="form-label">Senha</label>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            class="form-control"
+                            placeholder="Mínimo 8 caracteres"
+                            required
+                            minlength="8"
+                        >
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="password_confirmation" class="form-label">Confirmar Senha</label>
+                        <input
+                            type="password"
+                            id="password_confirmation"
+                            name="password_confirmation"
+                            class="form-control"
+                            placeholder="Repita a senha"
+                            required
+                            minlength="8"
+                        >
+                    </div>
+
+                    <button type="submit" class="btn btn-success w-100">
+                        <i class="bi bi-person-check me-1"></i> Criar Conta
+                    </button>
+                </form>
+
+                <hr>
+                <p class="text-center text-body-secondary mb-0">
+                    Já tem conta? <a href="/login">Faça login</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,6 +1,19 @@
+# Dependências
+/vendor/
+
+# Ambiente
 .env
-composer.lock
+
+# Cache e logs
+/var/cache/
+/var/logs/
+
+# IDE
+.idea/
 .vscode/
-vendor/
-install.lock
-.pdf
+*.swp
+.cspell
+
+# OS
+.DS_Store
+Thumbs.db
